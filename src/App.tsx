@@ -37,7 +37,7 @@ function App() {
   // 3. A mágica do React: usamos .map() para transformar dados em componentes.
   return (
     <div className="App">
-      <h1>Exemplo com React</h1>
+      <h1>Profile Cards</h1>
       <div className="profiles-container">
         {profilesData.map(profile => (
           <ProfileCard
